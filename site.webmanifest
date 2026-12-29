@@ -1,0 +1,21 @@
+{
+  "name": "Infinix Technolabs",
+  "short_name": "Infinix",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#020f2b",
+  "theme_color": "#020f2b",
+  "icons": [
+    {
+      "src": "assets/brand/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
